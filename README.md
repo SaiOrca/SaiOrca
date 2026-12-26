@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hello, World! I'm Sai Kiran 👋
 
-<!--
-**SaiOrca/SaiOrca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📍 India | Computer Science & AI Builder
 
-Here are some ideas to get you started:
+> Just a student trying to figure things out and build cool stuff along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently Exploring
+
+- Artificial Intelligence, Multimodal Agents & Live Voice/Vision Systems
+- Desktop Automation, Computer Vision & Set-of-Mark Grounding
+- Linux (Fedora / Wayland), Rust & Systems Engineering
+
+### My Developer Toolkit
+
+[![My Skills](https://skillicons.dev/icons?i=python,ts,rust,js,html,css,linux,git,github,vscode)](https://skillicons.dev)
+
+### Beyond the Terminal
+
+- Exploring AI agents, emerging technologies, and fast developer tooling.
+- Learning something new every day.
+- Collecting ideas faster than I can execute them.
+- Curious about almost everything, an expert at nothing (yet).
+
+### 🔗 Connect
+
+[GitHub](https://github.com/SaiOrca) · [Skydive 2.0](https://github.com/SaiOrca/skydive-2)
+
+---
+
+<p align="center">
+  <em>Stay curious. Keep building.</em>
+</p>
